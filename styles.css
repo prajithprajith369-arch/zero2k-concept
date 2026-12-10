@@ -182,3 +182,9 @@ html.f-nicole .sk::after{bottom:-.06em;height:.18em}
 .sk + .sk::after,.sk ~ .sk::after{animation-delay:1.25s}
 @keyframes draw{to{clip-path:inset(0 0 0 0)}}
 @media(prefers-reduced-motion:reduce){.sk::after{animation:none;clip-path:none}}
+
+/* member win screenshots: masonry columns, swipe row on phones */
+.wins{columns:3 260px;column-gap:18px;max-width:1040px;margin:0 auto}
+.wins figure{margin:0 0 18px;break-inside:avoid}
+.wins img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 22px 40px -28px rgba(20,10,10,.55);border:1px solid var(--line)}
+@media(max-width:600px){.wins{columns:auto;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;align-items:flex-start}.wins figure{flex:0 0 78%;margin:0;scroll-snap-align:center}}
