@@ -176,3 +176,9 @@ html.f-nicole .sk::after{bottom:-.06em;height:.18em}
 
 /* Nicole's photo sits lower so her head has room */
 .photo img{width:auto;height:90%;max-width:94%;object-fit:contain}
+
+/* underlines draw in left to right on load: $2,000 first, then 30 days */
+.sk::after{clip-path:inset(0 100% 0 0);animation:draw .7s cubic-bezier(.65,0,.35,1) .5s forwards}
+.sk + .sk::after,.sk ~ .sk::after{animation-delay:1.25s}
+@keyframes draw{to{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.sk::after{animation:none;clip-path:none}}
