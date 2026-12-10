@@ -147,7 +147,7 @@ footer{background:var(--night);color:#8d8780;border-top:1px solid #23201f;font-s
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(max-width:900px){.offer,.coach,.guar{grid-template-columns:minmax(0,1fr)}.form{position:static}.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}.quotes{grid-template-columns:minmax(0,1fr)}.photo{max-width:440px}}
-@media(max-width:600px){.top{margin:12px 12px 0}.top{padding-left:16px}.top .btn{font-size:14px;gap:10px;padding-left:16px}.top .btn .ic{width:32px;height:32px}.top .long{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.stats{gap:8px}.stat{padding:12px 10px}.stat span{font-size:12px;line-height:1.35}.bar .in{gap:8px 10px;font-size:13.5px}.bar .hide{display:none}.cta-row{flex-direction:column}.video{border-radius:14px}}
+@media(max-width:600px){.m-hide{display:none}.top{margin:12px 12px 0}.top{padding-left:16px}.top .btn{font-size:14px;gap:10px;padding-left:16px}.top .btn .ic{width:32px;height:32px}.top .long{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.stats{gap:8px}.stat{padding:12px 10px}.stat span{font-size:12px;line-height:1.35}.bar .in{gap:8px 10px;font-size:13.5px}.bar .hide{display:none}.cta-row{flex-direction:column}.video{border-radius:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.btn::after,.btn .ic svg{animation:none}}
 
 /* red hand-drawn underline under key words in the hero headline */
