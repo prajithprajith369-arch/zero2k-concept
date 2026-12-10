@@ -178,10 +178,12 @@ html.f-nicole .sk::after{bottom:-.06em;height:.18em}
 .photo img{width:auto;height:90%;max-width:94%;object-fit:contain}
 
 /* underlines draw in left to right on load: $2,000 first, then 30 days */
-.sk::after{clip-path:inset(0 100% 0 0);animation:draw .7s cubic-bezier(.65,0,.35,1) .5s forwards}
-.sk + .sk::after,.sk ~ .sk::after{animation-delay:1.25s}
-@keyframes draw{to{clip-path:inset(0 0 0 0)}}
-@media(prefers-reduced-motion:reduce){.sk::after{animation:none;clip-path:none}}
+/* transform runs on the GPU; waits for the headline font so the line doesn't jump when it swaps in */
+.sk::after{transform:scaleX(0);transform-origin:left center;will-change:transform}
+html.fr .sk::after{animation:draw .6s cubic-bezier(.65,0,.35,1) .1s forwards}
+html.fr .sk ~ .sk::after{animation-delay:.7s}
+@keyframes draw{to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.sk::after,html.fr .sk::after{animation:none;transform:none}}
 
 /* member win screenshots: masonry columns, swipe row on phones */
 .wins{columns:3 260px;column-gap:18px;max-width:1040px;margin:0 auto}
