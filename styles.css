@@ -53,8 +53,8 @@ p{margin:0}
 
 /* hero */
 .hero{text-align:center;padding-top:clamp(28px,4vw,56px)}
-.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--warm);border-radius:999px;padding:5px 16px 5px 5px;font-size:14.5px;color:var(--ink2);margin-bottom:22px}
-.pill img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--peach)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--warm);border-radius:999px;padding:3px 12px 3px 3px;font-size:13px;color:var(--ink2);margin-bottom:16px}
+.pill img{width:24px;height:24px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--peach)}
 .pill b{color:var(--ink);font-weight:600}
 .hero .lead{margin:18px auto 0}
 .video{position:relative;max-width:1000px;margin:clamp(26px,3.5vw,40px) auto 0;border-radius:22px;aspect-ratio:16/9;background:#000;box-shadow:0 30px 60px -36px rgba(20,10,10,.55)}
@@ -147,7 +147,7 @@ footer{background:var(--night);color:#8d8780;border-top:1px solid #23201f;font-s
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(max-width:900px){.offer,.coach,.guar{grid-template-columns:minmax(0,1fr)}.form{position:static}.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}.quotes{grid-template-columns:minmax(0,1fr)}.photo{max-width:440px}}
-@media(max-width:600px){.m-hide{display:none}.top{margin:12px 12px 0}.top{padding-left:16px}.top .btn{font-size:14px;gap:10px;padding-left:16px}.top .btn .ic{width:32px;height:32px}.top .long{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.stats{gap:8px}.stat{padding:12px 10px}.stat span{font-size:12px;line-height:1.35}.bar .in{gap:8px 10px;font-size:13.5px}.bar .hide{display:none}.cta-row{flex-direction:column}.video{border-radius:14px}}
+@media(max-width:600px){.pill{display:none}.top{margin:12px 12px 0}.top{padding-left:16px}.top .btn{font-size:14px;gap:10px;padding-left:16px}.top .btn .ic{width:32px;height:32px}.top .long{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.stats{gap:8px}.stat{padding:12px 10px}.stat span{font-size:12px;line-height:1.35}.bar .in{gap:8px 10px;font-size:13.5px}.bar .hide{display:none}.cta-row{flex-direction:column}.video{border-radius:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.btn::after,.btn .ic svg{animation:none}}
 
 /* red hand-drawn underline under key words in the hero headline */
